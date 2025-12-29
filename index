@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My IT Blog</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+.btn {
+  display: block;
+  width: 80%;
+  max-width: 300px;
+  margin: 10px auto;
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.telegram { background: #0088cc; color: white; }
+.instagram { background: #e1306c; color: white; }
+.donate { background: gold; color: black; }
+.card {
+  background: #f5f5f5;
+  padding: 15px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 320px;
+  margin: 20px auto;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+<body>
+
+<h1>Assalomu alaykum!</h1>
+<p>IT olimpiada masalalari, mobil o‘yinlar va foydali kontentlar</p>
+
+<a href="https://t.me/kanal_nomi" target="_blank">
+  <button class="btn telegram">📢 Telegram kanal</button>
+</a>
+
+<a href="https://instagram.com/username" target="_blank">
+  <button class="btn instagram">📸 Instagram аккаунт</button>
+</a>
+
+<button class="btn donate" onclick="document.getElementById('card').style.display='block'">
+  💰 Donat qilish
+</button>
+
+<div id="card" class="card" style="display:none">
+  <h3>Donat uchun karta</h3>
+  <p>8600 1234 5678 9012</p>
+  <button onclick="navigator.clipboard.writeText('8600 1234 5678 9012'); alert('Karta nusxalandi!')">
+    Nusxalash
+  </button>
+</div>
+
+<div class="card">
+  <h3>Kontent qo‘shish uchun joy</h3>
+  <p>Bu yerga maqola, masala yechimi yoki o‘yin sharhi yozishingiz mumkin</p>
+</div>
+
+</body>
+</html>
